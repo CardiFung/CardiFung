@@ -1,4 +1,5 @@
-![logo](.239834322.jpg)
+![logo](./239834322.jpg)
+
 
 # Hi, I'm CardiFung
 
