@@ -14,3 +14,5 @@
 ![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=CardiFung&show_icons=true&theme=tokyonight)
 
 ---
+
+The longer you can look back, the farther you can look forward. - Winston Churchill
